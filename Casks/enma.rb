@@ -1,6 +1,6 @@
 cask "enma" do
-  version "0.1.0"
-  sha256 "1292379bcf97b60f24028bda38f243976d46690fd86b626769d0e2f91a3068b3"
+  version "0.1.1"
+  sha256 "8b56292b7dec52c0cdadfca2f9f6e2ae91f6972ee64ef632fab7d33bab2a7421"
 
   url "https://github.com/RajeshPandey057/enma/releases/download/v#{version}/Enma.zip"
   name "Enma"
